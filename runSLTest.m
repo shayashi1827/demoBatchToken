@@ -6,7 +6,7 @@ ro = tf.run();
 
 % generate report
 if(exist("TestResults", "dir") == 7)
-    rmdir("TestResults");
+    rmdir("TestResults", "s");
 end
 mkdir("TestResults");
 
